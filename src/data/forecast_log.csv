@@ -18,3 +18,6 @@ origin,source,series_id,target,forecast,low,high,actual,error_pct,in_band,logged
 2026-10-01,claude,hpi_apartment_h6,2027-04-01,487500.0,470000,505000,,,,2026-11-07
 2026-10-01,claude,hpi_composite_h12,2027-10-01,1065000.0,1020000,1110000,,,,2026-11-07
 2026-10-01,claude,hpi_composite_h6,2027-04-01,1085000.0,1050000,1120000,,,,2026-11-07
+2026-10-01,claude,starts_all_next12,2027-10-01,1850.0,700,3000,,,,2026-11-30
+2026-10-01,claude,starts_apartment_next12,2027-10-01,1925.0,350,3500,,,,2026-11-30
+2026-10-01,claude,under_construction_h12,2027-10-01,2300.0,1600,3000,,,,2026-11-30

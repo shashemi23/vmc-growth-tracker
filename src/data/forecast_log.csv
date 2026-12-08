@@ -21,3 +21,7 @@ origin,source,series_id,target,forecast,low,high,actual,error_pct,in_band,logged
 2026-10-01,claude,starts_all_next12,2027-10-01,1850.0,700,3000,,,,2026-11-30
 2026-10-01,claude,starts_apartment_next12,2027-10-01,1925.0,350,3500,,,,2026-11-30
 2026-10-01,claude,under_construction_h12,2027-10-01,2300.0,1600,3000,,,,2026-11-30
+2026-11-01,baseline,hpi_apartment_h12,2027-11-01,478280.6,393242.8,552867.3,,,,2026-12-08
+2026-11-01,baseline,hpi_apartment_h6,2027-05-01,499900.0,462505.0,556866.1,,,,2026-12-08
+2026-11-01,baseline,hpi_composite_h12,2027-11-01,1057728.2,910443.7,1208517.2,,,,2026-12-08
+2026-11-01,baseline,hpi_composite_h6,2027-05-01,1069905.3,968242.0,1173901.7,,,,2026-12-08
